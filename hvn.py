@@ -31,8 +31,8 @@ pozitif_mi = 2 > 0
 print("Sayı pozitif mi?", pozitif_mi)
 
 #6.Kullanıcıdan bir kelime alıp kelimenin ilk 3 harfini ve son 2 harfini yazdıran program.
-x = "gokhan"
-y = "gokhan"
+x = "gökhan"
+y = "gökhan"
 print(x[0:5])
 print(y[-3:])
 
@@ -74,4 +74,4 @@ print("Birinci sayı ikinciden büyük mü?", birinci_buyuk_mu)
 #12.Bir sayının hem 3’e hem de 9’e tam bölünüp bölünmediğini kontrol eden program
 sayi = int(input("Bir sayı girin: "))
 bolunur_mu = (sayi % 3 == 0) and (sayi % 9 == 0)
-print("Sayı hem 3'e hem de 6'e tam bölünüyor mu?", bolunur_mu)
+print("Sayı hem 3'e hem de 9'e tam bölünüyor mu?", bolunur_mu)
